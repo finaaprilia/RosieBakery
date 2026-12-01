@@ -13,8 +13,7 @@ dist-ssr
 *.local
 
 # Environment variables
-.env
-.env.*
+.env*
 !.env.example
 
 # Editor directories and files
@@ -30,3 +29,4 @@ dist-ssr
 
 # Next.js
 .next
+tsconfig.tsbuildinfo

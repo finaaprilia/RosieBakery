@@ -8,9 +8,10 @@ export async function middleware(req: NextRequest) {
 
     let role: string | null = null
     const token = req.cookies.get(SESSION_COOKIE)?.value
-    if (token) {
+    const authSecret = process.env.AUTH_SECRET
+    if (token && authSecret) {
         try {
-            const { payload } = await jwtVerify(token, new TextEncoder().encode(process.env.AUTH_SECRET))
+            const { payload } = await jwtVerify(token, new TextEncoder().encode(authSecret))
             role = String(payload.role)
         } catch {
             role = null
