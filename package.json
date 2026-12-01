@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "serviceb": "npm --prefix serviceB start"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.0",
